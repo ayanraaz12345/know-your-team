@@ -184,7 +184,7 @@ jobs:
       - name: Checkout manifests repo
         uses: actions/checkout@v4
         with:
-          repository: ayanraaz12345/know-your-team-manifests /know-your-team-manifests
+          repository: ayanraaz12345/know-your-team-manifests
           token: ${{ secrets.MANIFESTS_REPO_TOKEN }}
           path: manifests
 
