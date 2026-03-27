@@ -31,7 +31,7 @@ jobs:
 
       - name: Install backend deps
         working-directory: backend
-        run: npm ci
+        run: npm install
 
       - name: Run backend tests
         working-directory: backend
@@ -39,7 +39,7 @@ jobs:
 
       - name: Install frontend deps
         working-directory: frontend
-        run: npm ci
+        run: npm install
 
       - name: Build frontend (lint check)
         working-directory: frontend
