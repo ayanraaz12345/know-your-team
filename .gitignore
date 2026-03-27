@@ -8,3 +8,4 @@ dist/
 .vite/
 coverage/
 *.sealed.yml
+k8s-manifests/
