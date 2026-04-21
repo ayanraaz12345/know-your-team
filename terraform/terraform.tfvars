@@ -1,0 +1,10 @@
+aws_region         = "us-east-1"
+cluster_name       = "know-your-team"
+environment        = "production"
+node_instance_type = "t3.medium"
+node_min           = 1
+node_max           = 4
+node_desired       = 2
+db_username        = "kytuser"
+db_password        = "kytpassword123"
+db_name            = "knowyourteam"
