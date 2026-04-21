@@ -9,3 +9,6 @@ dist/
 coverage/
 *.sealed.yml
 k8s-manifests/
+terraform/.terraform/
+*.tfstate
+*.tfstate.backup
